@@ -9,7 +9,7 @@
 ## Part 1 — Student Information
 | Name | Student ID | Date | Group |
 |---|---|---|---|
-| | | | |
+| | | | |docker compose up --no-build --pull never
 
 ## Part 2 — Lecture Questions
 Answer in your own words (2–4 sentences each).
